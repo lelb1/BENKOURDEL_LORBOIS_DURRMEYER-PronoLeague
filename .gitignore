@@ -42,3 +42,6 @@ htmlcov/
 # =========================
 .DS_Store
 Thumbs.db
+.idea/workspace.xml
+.ai/mcp/mcp.json
+.idea/workspace.xml
