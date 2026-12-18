@@ -1,3 +1,7 @@
+CREATE DATABASE IF NOT EXISTS prono_league
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
 USE prono_league;
 
 -- 1. TABLE USER
