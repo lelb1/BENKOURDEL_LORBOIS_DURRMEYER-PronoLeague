@@ -1,0 +1,44 @@
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# FRONTEND - Angular
+# =========================
+frontend/node_modules/
+frontend/.angular/cache/
+frontend/dist/
+frontend/coverage/
+
+# =========================
+# BACKEND - Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# =========================
+# ENVIRONNEMENT
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
